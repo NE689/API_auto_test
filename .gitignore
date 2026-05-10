@@ -1,0 +1,21 @@
+# Python虚拟环境
+venv/
+
+# Python缓存
+__pycache__/
+
+# PyCharm配置
+.idea/
+
+# 日志
+logs/
+
+# 测试报告
+report/
+
+# mac系统文件（可选）
+.DS_Store
+
+t1.txt
+
+login.txt
