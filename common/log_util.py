@@ -23,7 +23,8 @@ class LogUtil:
 
         # 设置日志格式
         formatter=logging.Formatter(
-            "%(asctime)s %(levelname)s %(message)s"  # 时间  日志等级  日志内容
+            # 时间  日志等级  日志内容
+            "%(asctime)s %(levelname)s %(message)s"
         )
 
         # handler绑定格式

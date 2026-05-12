@@ -1,6 +1,12 @@
 import os
 
-# 一键执行
+'''
+一键执行
+python run.py
+即可：
+执行测试
+生成报告
+'''
 
 os.system(
     "pytest --alluredir=./report/temp"
@@ -11,9 +17,3 @@ os.system(
 )
 
 
-'''
-python run.py
-即可：
-执行测试
-生成报告
-'''

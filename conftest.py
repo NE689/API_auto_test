@@ -1,12 +1,4 @@
-'''
-pytest 特殊文件
-pytest 会：
-自动加载
-不需要 import。
-'''
-
 import pytest
-
 from common.requests_util import RequestsUtil
 
 

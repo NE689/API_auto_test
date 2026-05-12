@@ -1,7 +1,6 @@
 import pymysql
-from pymysql import charset
-
 from common.yaml_util import YamlUtil
+
 
 class MysqlUtil:
 
